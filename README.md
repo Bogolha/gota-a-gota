@@ -46,6 +46,7 @@ Depois de instalada, a própria aplicação avisa quando houver uma **nova vers�
 
 | Versão | Novidades |
 |---|---|
+| 0.6.0 | Widget, recipientes personalizáveis, horas de acordar/deitar, lembrete dinâmico, sequência e estatísticas de 30 dias, tema azul/modo escuro |
 | 0.5.0 | Secção «Sobre» nas definições (versão e criador), idioma português/inglês, verificação manual de atualizações |
 | 0.4.0 | Assinatura estável (atualizações sem perder dados), atualização automática e canal público de versões |
 | 0.3.0 | Gota grande no ecrã principal que se enche com o progresso do dia |
