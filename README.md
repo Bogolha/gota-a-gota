@@ -46,6 +46,7 @@ Depois de instalada, a própria aplicação avisa quando houver uma **nova vers�
 
 | Versão | Novidades |
 |---|---|
+| 0.5.0 | Secção «Sobre» nas definições (versão e criador), idioma português/inglês, verificação manual de atualizações |
 | 0.4.0 | Assinatura estável (atualizações sem perder dados), atualização automática e canal público de versões |
 | 0.3.0 | Gota grande no ecrã principal que se enche com o progresso do dia |
 | 0.2.1 | Ícone minimalista da gota e ícone próprio nas notificações |
@@ -54,4 +55,10 @@ Depois de instalada, a própria aplicação avisa quando houver uma **nova vers�
 
 ---
 
-*Aplicação pessoal, feita à medida. O código-fonte é mantido em repositório privado; este espaço serve para distribuir as versões e contar o que a aplicação faz.*
+*Criado por **Rikikion**. Aplicação pessoal, feita à medida. O código-fonte é mantido em repositório privado; este espaço serve para distribuir as versões e contar o que a aplicação faz.*
+
+---
+
+## 🇬🇧 English
+
+**Gota a Gota** ("Drop by Drop") is a simple Android hydration app created by **Rikikion**: log each glass of water with one tap, watch the droplet fill up to your daily goal, and get reliable reminders between 08:00 and 22:00 — even with the app closed. No accounts, no ads; your data stays on your phone. Download the latest APK from the [`releases/`](releases/) folder; the app itself will tell you when a new version is available. The interface is available in Portuguese and English (Settings > Language).
